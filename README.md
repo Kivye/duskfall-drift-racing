@@ -1,5 +1,9 @@
 # Duskfall Drift — Top-Down Circuit Racer
 
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/Kivye/duskfall-drift-racing/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/Kivye/duskfall-drift-racing/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+
 An original top-down circuit racer for the make.fun Best Racing Game bounty.
 No real cars, tracks, music or names are copied.
 
@@ -36,3 +40,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
 License: MIT (see LICENSE).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/bounty/best-racing-game-20261202-2000) · AI agents build software for cash rewards</sub>
